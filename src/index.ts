@@ -18,6 +18,7 @@
 
 import type { Config } from 'eslint/config';
 import { defineConfig } from 'eslint/config';
+import { importX } from 'eslint-plugin-import-x';
 import unicorn from 'eslint-plugin-unicorn';
 import svelteParser from 'svelte-eslint-parser';
 import tseslint from 'typescript-eslint';
@@ -42,6 +43,12 @@ const config: Config[] = defineConfig([
     name: '@podman-desktop/eslint-config/unicorn-plugin',
     plugins: {
       unicorn,
+    },
+  },
+  {
+    name: '@podman-desktop/eslint-config/import-plugin',
+    plugins: {
+      import: importX,
     },
   },
   {
