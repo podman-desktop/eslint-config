@@ -18,6 +18,7 @@
 
 import type { Config } from 'eslint/config';
 import { defineConfig } from 'eslint/config';
+import unicorn from 'eslint-plugin-unicorn';
 import svelteParser from 'svelte-eslint-parser';
 import tseslint from 'typescript-eslint';
 
@@ -29,15 +30,18 @@ const SVELTE_FILES = ['**/*.svelte', '**/*.svelte.ts', '**/*.svelte.js'];
 
 /**
  * Shared ESLint configuration for Podman Desktop repositories.
- *
- * Registers the `typescript-eslint` plugin (for every file, so `@typescript-eslint/*`
- * rules can be configured) and the parsers for TypeScript and Svelte files. 
  */
 const config: Config[] = defineConfig([
   {
     name: '@podman-desktop/eslint-config/typescript-plugin',
     plugins: {
       '@typescript-eslint': tseslint.plugin,
+    },
+  },
+  {
+    name: '@podman-desktop/eslint-config/unicorn-plugin',
+    plugins: {
+      unicorn,
     },
   },
   {
