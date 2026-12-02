@@ -9,7 +9,11 @@ The config registers:
 - `svelte-eslint-parser` for `**/*.svelte`, `**/*.svelte.ts` and `**/*.svelte.js` files, with
   `@typescript-eslint/parser` parsing `<script lang="ts">`.
 
-No rule is enabled yet: rules are added one by one.
+It also enables the following rules, for every file:
+
+- [`prefer-promise-reject-errors`](https://eslint.org/docs/latest/rules/prefer-promise-reject-errors).
+
+More rules are added one by one.
 
 `parserOptions` (`project`, `projectService`) is not set by the shared config: it stays in each
 repository.
