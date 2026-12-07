@@ -73,6 +73,13 @@ const config: Config[] = defineConfig([
     name: '@podman-desktop/eslint-config/eslint-rules',
     rules: {
       'prefer-promise-reject-errors': 'error',
+    }
+  }, 
+  {
+    name: '@podman-desktop/eslint-config/typescript-eslint-rules',
+    rules: {
+      'no-unused-vars': 'off',
+      '@typescript-eslint/no-unused-vars': ['error', { argsIgnorePattern: '^_', caughtErrors: 'none' }],
     },
   },
 ]);
