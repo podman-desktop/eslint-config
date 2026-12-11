@@ -11,6 +11,7 @@ The config registers:
 
 It also enables the following rules, for every file:
 
+- [`eqeqeq`](https://eslint.org/docs/latest/rules/eqeqeq);
 - [`prefer-promise-reject-errors`](https://eslint.org/docs/latest/rules/prefer-promise-reject-errors).
 
 More rules are added one by one.

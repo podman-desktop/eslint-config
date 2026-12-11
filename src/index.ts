@@ -72,6 +72,7 @@ const config: Config[] = defineConfig([
   {
     name: '@podman-desktop/eslint-config/eslint-rules',
     rules: {
+      eqeqeq: 'error',
       'prefer-promise-reject-errors': 'error',
     }
   }, 
