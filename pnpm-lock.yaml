@@ -172,6 +172,9 @@ importers:
       eslint:
         specifier: ^10.12.0
         version: 10.17.0
+      eslint-import-resolver-typescript:
+        specifier: ^4.4.6
+        version: 4.4.6(eslint-plugin-import-x@4.20.0(@typescript-eslint/parser@8.75.0(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.74.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0))(eslint@10.17.0)
       eslint-plugin-import-x:
         specifier: ^4.18.1
         version: 4.20.0(@typescript-eslint/parser@8.75.0(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.74.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)
@@ -644,6 +647,19 @@ packages:
       unrs-resolver:
         optional: true
 
+  eslint-import-resolver-typescript@4.4.6:
+    resolution: {integrity: sha512-RQYEDzopHS1KBruU5uJyHp2gNCOCL9qCCGCL7w4B1WVOvjm6nVRSsy0UC5+tcBSEHlBvW7S89zOchr1bXXQWUA==}
+    engines: {node: ^16.17.0 || >=18.6.0}
+    peerDependencies:
+      eslint: '*'
+      eslint-plugin-import: '*'
+      eslint-plugin-import-x: '*'
+    peerDependenciesMeta:
+      eslint-plugin-import:
+        optional: true
+      eslint-plugin-import-x:
+        optional: true
+
   eslint-plugin-import-x@4.20.0:
     resolution: {integrity: sha512-wTzblHd5CxJMHVeVixJPw6RcKdnadqcr2Wmb8HRCZ+uMsQochCBKSV30FnvfkaXjBipFzTHTB11nUvdvDdAIVA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
@@ -814,6 +830,9 @@ packages:
   is-builtin-module@5.0.0:
     resolution: {integrity: sha512-f4RqJKBUe5rQkJ2eJEJBXSticB3hGbN9j0yxxMQFqIW89Jp9WYFtzfTcRlstDKVUTRzSOTLKRfO9vIztenwtxA==}
     engines: {node: '>=18.20'}
+
+  is-bun-module@2.0.0:
+    resolution: {integrity: sha512-gNCGbnnnnFAUGKeZ9PdbyeGYJqewpmc2aKHUEMO5nQPWU9lOmv7jcmQIv+qHD8fXW6W7qfuCwX4rY9LNRjXrkQ==}
 
   is-extglob@2.1.1:
     resolution: {integrity: sha512-SbKbANkN603Vi4jEZv49LeVJMn4yGwsbzZworEoyEiutsN3nJYdbO36zfhGJ6QEDpOZIFkDtnq5JRxmvl3jsoQ==}
@@ -1482,6 +1501,21 @@ snapshots:
     optionalDependencies:
       unrs-resolver: 1.13.0
 
+  eslint-import-resolver-typescript@4.4.6(eslint-plugin-import-x@4.20.0(@typescript-eslint/parser@8.75.0(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.74.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0))(eslint@10.17.0):
+    dependencies:
+      debug: 4.4.3
+      eslint: 10.17.0
+      eslint-import-context: 0.1.9(unrs-resolver@1.13.0)
+      get-tsconfig: 4.14.3
+      is-bun-module: 2.0.0
+      stable-hash-x: 0.2.0
+      tinyglobby: 0.2.17
+      unrs-resolver: 1.13.0
+    optionalDependencies:
+      eslint-plugin-import-x: 4.20.0(@typescript-eslint/parser@8.75.0(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.74.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)
+    transitivePeerDependencies:
+      - supports-color
+
   eslint-plugin-import-x@4.20.0(@typescript-eslint/parser@8.75.0(eslint@10.17.0)(typescript@6.0.3))(@typescript-eslint/utils@8.74.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0):
     dependencies:
       '@typescript-eslint/types': 8.75.0
@@ -1674,6 +1708,10 @@ snapshots:
   is-builtin-module@5.0.0:
     dependencies:
       builtin-modules: 5.5.0
+
+  is-bun-module@2.0.0:
+    dependencies:
+      semver: 7.8.5
 
   is-extglob@2.1.1: {}
 

@@ -52,6 +52,10 @@ const config: Config[] = defineConfig([
     },
   },
   {
+    name: '@podman-desktop/eslint-config/import-x',
+    extends: [importX.flatConfigs.recommended, importX.flatConfigs.typescript],
+  },
+  {
     name: '@podman-desktop/eslint-config/typescript-parser',
     files: TYPESCRIPT_FILES,
     languageOptions: {
