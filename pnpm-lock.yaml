@@ -183,10 +183,10 @@ importers:
         version: 80.0.0(eslint@10.17.0)(typescript@6.0.3)
       svelte:
         specifier: ^5.59.1
-        version: 5.60.2(@typescript-eslint/types@8.71.0)
+        version: 5.61.0(@typescript-eslint/types@8.71.0)
       svelte-eslint-parser:
         specifier: ^1.11.0
-        version: 1.13.0(svelte@5.60.2(@typescript-eslint/types@8.71.0))
+        version: 1.13.0(svelte@5.61.0(@typescript-eslint/types@8.71.0))
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -1016,8 +1016,8 @@ packages:
       svelte:
         optional: true
 
-  svelte@5.60.2:
-    resolution: {integrity: sha512-AlsscDbX17QNh1MV4ZO/7a8XpjDrWTDX8Wv3QjHzFATvC7NL+z/PRvu0poBAkVZe8dvpvieGBqcJio7aopkh0A==}
+  svelte@5.61.0:
+    resolution: {integrity: sha512-XRrFBqxmxrG3E/XYjxjq0fplc+fjIS//mR6+3jJqybxWoClOMQ+zmByv/j1nY5oLwLfTvZCzBjbMCDLq5wdNUA==}
     engines: {node: '>=18'}
 
   tinyglobby@0.2.17:
@@ -1288,7 +1288,7 @@ snapshots:
       '@typescript-eslint/types': 8.74.0
       '@typescript-eslint/visitor-keys': 8.74.0
       debug: 4.4.3
-      minimatch: 11.0.9
+      minimatch: 11.0.13
       semver: 7.8.5
       tinyglobby: 0.2.17
       ts-api-utils: 2.5.0(typescript@6.0.3)
@@ -1304,7 +1304,7 @@ snapshots:
       '@typescript-eslint/types': 8.75.0
       '@typescript-eslint/visitor-keys': 8.75.0
       debug: 4.4.3
-      minimatch: 11.0.9
+      minimatch: 11.0.13
       semver: 7.8.5
       tinyglobby: 0.2.17
       ts-api-utils: 2.5.0(typescript@6.0.3)
@@ -1852,7 +1852,7 @@ snapshots:
 
   strip-indent@4.1.1: {}
 
-  svelte-eslint-parser@1.13.0(svelte@5.60.2(@typescript-eslint/types@8.71.0)):
+  svelte-eslint-parser@1.13.0(svelte@5.61.0(@typescript-eslint/types@8.71.0)):
     dependencies:
       eslint-scope: 8.4.0
       eslint-visitor-keys: 4.2.1
@@ -1862,9 +1862,9 @@ snapshots:
       postcss-selector-parser: 7.2.1
       semver: 7.8.5
     optionalDependencies:
-      svelte: 5.60.2(@typescript-eslint/types@8.71.0)
+      svelte: 5.61.0(@typescript-eslint/types@8.71.0)
 
-  svelte@5.60.2(@typescript-eslint/types@8.71.0):
+  svelte@5.61.0(@typescript-eslint/types@8.71.0):
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@jridgewell/sourcemap-codec': 1.6.0
